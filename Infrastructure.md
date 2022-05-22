@@ -12,7 +12,7 @@ Create a resizeble window with favicon, title and camera.
 
 # Write ShaderProgram 
 
-###Description 
+### Description 
 
 Create a shader program to process the model, colours, textures, lighting.  
 
