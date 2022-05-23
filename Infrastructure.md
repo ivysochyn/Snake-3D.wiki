@@ -10,7 +10,7 @@ Create a resizeble window with favicon, title and camera.
 * Make the window be resizeble
 * Add window title and favicon of snake 
 
-# Write ShaderProgram 
+# Write ShaderProgram [DONE]
 
 ### Description 
 
