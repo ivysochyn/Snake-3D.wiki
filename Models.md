@@ -52,7 +52,7 @@ Map of the game has to be in square shape, on borders of which is located wall i
 
 ### Project's Tasks
 
-* Create a square shaped terrain using minimaps with green-chess color
+* Create a square shaped terrain using minimaps with green-chess color (20x20)
 * Add lightning
 * Add walls to map borders
 * Add tree at the center of the map
